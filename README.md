@@ -1,8 +1,12 @@
 # no-comments
 
 [![AI-DECLARATION: copilot](https://img.shields.io/badge/䷼%20AI--DECLARATION-copilot-fee2e2?labelColor=fee2e2)](https://ai-declaration.md)
+[![Dimwit Pledge](https://dimwit.me/pledge.svg)](https://dimwit.me/pledge)
 
 A skill that strips redundant, narrating, and self-explanatory comments so the code speaks for itself.
+
+> [!NOTE]
+> This project is backed by the [Dimwit Pledge](https://dimwit.me/pledge).
 
 Most comments an agent writes restate the line above them and rot the moment the code changes. This skill deletes those, keeps the ones carrying information the code genuinely cannot, and upgrades doc blocks that only echo the signature.
 
