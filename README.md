@@ -12,11 +12,11 @@ Most comments an agent writes restate the line above them and rot the moment the
 
 ## Installing it
 
-As a plugin:
+With the Dimwittery plugin, which brings the other Dimwit skills too:
 
 ```
 /plugin marketplace add DimwitLabs/Dimwittery
-/plugin install no-comments@dimwittery
+/plugin install dimwittery@dimwittery
 ```
 
 As a skill, clone into your skills folder:
