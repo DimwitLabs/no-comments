@@ -15,7 +15,7 @@ Most comments an agent writes restate the line above them and rot the moment the
 As a plugin:
 
 ```
-/plugin marketplace add DimwitLabs/dimwittery
+/plugin marketplace add DimwitLabs/Dimwittery
 /plugin install no-comments@dimwittery
 ```
 
