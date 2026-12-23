@@ -1,0 +1,12 @@
+{
+  "name": "no-comments",
+  "version": "0.1.0",
+  "description": "Strips redundant, narrating, and self-explanatory comments so the code speaks for itself.",
+  "author": {
+    "name": "DimwitLabs",
+    "url": "https://github.com/DimwitLabs"
+  },
+  "homepage": "https://github.com/DimwitLabs/no-comments",
+  "license": "MIT",
+  "icon": "./icon.png"
+}

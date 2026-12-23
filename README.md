@@ -10,6 +10,21 @@ A skill that strips redundant, narrating, and self-explanatory comments so the c
 
 Most comments an agent writes restate the line above them and rot the moment the code changes. This skill deletes those, keeps the ones carrying information the code genuinely cannot, and upgrades doc blocks that only echo the signature.
 
+## Installing it
+
+As a plugin:
+
+```
+/plugin marketplace add DimwitLabs/dimwittery
+/plugin install no-comments@dimwittery
+```
+
+As a skill, clone into your skills folder:
+
+```bash
+git clone https://github.com/DimwitLabs/no-comments ~/.claude/skills/no-comments
+```
+
 ## Using it
 
 - `/no-comments`
